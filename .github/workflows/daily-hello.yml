@@ -1,11 +1,11 @@
 # 示例：每天定时跑一次的 GitHub Actions
 # 放进任意仓库的 .github/workflows/ 目录，push 后即生效
-# 定时用 UTC 时间：'0 2 * * *' = 每天 10:00（北京时间）
+# 定时用 UTC 时间：'17 2 * * *' = 每天 10:17（北京时间）
 name: daily-hello
 
 on:
   schedule:
-    - cron: '0 2 * * *'
+    - cron: '17 2 * * *'
   workflow_dispatch:  # 也允许在网页上点一下手动跑
 
 jobs:
